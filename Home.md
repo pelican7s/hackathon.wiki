@@ -12,7 +12,8 @@ Some useful links
 
 * Nginx
 
-* HTTP performance test
+* HTTP load test
 1. node.js process load balancing comparing: https://medium.com/@fermads/node-js-process-load-balancing-comparing-cluster-iptables-and-nginx-6746aaf38272
 2. Apache VS nginx VS node.js: https://iwf1.com/apache-vs-nginx-vs-node-js-and-what-it-means-about-the-performance-of-wordpress-vs-ghost
+3. Load test tool comparation: https://www.blazemeter.com/blog/open-source-load-testing-tools-which-one-should-you-use
 
